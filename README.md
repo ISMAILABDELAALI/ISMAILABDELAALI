@@ -2,7 +2,7 @@
 
 ### Computer Vision & AI Engineer
 
-####Artificial Intelligence | Computer Vision | Image Processing | Medical Imaging
+#### Artificial Intelligence | Computer Vision | Image Processing | Medical Imaging
 
 Master's graduate in Artificial Intelligence and Signal & Image Processing, interested in developing intelligent solutions for visual understanding, image analysis, and medical applications.
 
