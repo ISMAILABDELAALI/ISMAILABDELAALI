@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi, I'm Ismail Abdelaali 👋
+
+### Computer Vision & AI Engineer
+
+####Artificial Intelligence | Computer Vision | Image Processing | Medical Imaging
+
+Master's graduate in Artificial Intelligence and Signal & Image Processing, interested in developing intelligent solutions for visual understanding, image analysis, and medical applications.
+
+My work and interests focus on applying machine learning, deep learning, and image processing techniques to solve real-world challenges. 👋
 
 <!--
 **ISMAILABDELAALI/ISMAILABDELAALI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
